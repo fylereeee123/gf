@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Question</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:
+      linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+      url('ring.jpeg') center center / contain no-repeat;
+    background-color:#000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+/* Container */
+.container{
+    padding:45px;
+    max-width:900px;
+    background:rgba(0,0,0,0.4); /* simple dark box */
+    border-radius:20px;
+    animation:fade 1.5s ease;
+}
+
+/* Heading */
+h1{
+    font-size:46px;
+    margin-bottom:18px;
+}
+
+/* Text */
+p{
+    font-size:24px;
+    line-height:1.8;
+}
+
+/* Button */
+button{
+    margin-top:35px;
+    padding:15px 48px;
+    border:none;
+    border-radius:40px;
+    font-size:18px;
+    background:#ff4d6d;
+    color:white;
+    cursor:pointer;
+    box-shadow:0 10px 30px rgba(255,77,109,0.45);
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ff1f4c;
+    transform:scale(1.06);
+}
+
+/* Animation */
+@keyframes fade{
+    from{opacity:0; transform:translateY(25px);}
+    to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>One Question 💍</h1>
+
+    <p>
+        Will you stay with me forever? 💖<br><br>
+
+        Kya humesha saath rehna hi hai —  
+        har din, har phase, har khushi aur har mushkil mein? 🥺💞<br><br>
+
+        Haath pakad ke 🤝, dil se ❤️,  
+        bina chhode… bas hum 💑✨
+    </p>
+
+    <button onclick="next()">YES 💗</button>
+</div>
+
+<script>
+function next(){
+    location.href="page9.html";
+}
+</script>
+
+</body>
+</html>
+

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Why You</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background:url('suhani2.jpeg') center center / cover no-repeat;
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  color:white;
+  text-align:center;
+  overflow-y:auto;
+  padding:40px 15px;
+}
+
+/* CONTENT WITHOUT CARD */
+.container{
+  max-width:850px;
+  animation:fade 1.5s;
+}
+
+/* Heading */
+h1{
+  font-size:46px;
+  margin-bottom:20px;
+  text-shadow:0 3px 15px rgba(0,0,0,0.8); /* 🔥 readability */
+}
+
+/* Paragraph */
+p{
+  font-size:22px;
+  line-height:1.9;
+  text-shadow:0 2px 12px rgba(0,0,0,0.9); /* 🔥 text readable on image */
+}
+
+/* Button */
+button{
+  margin-top:30px;
+  padding:12px 35px;
+  border:none;
+  border-radius:30px;
+  font-size:18px;
+  background:#ff4d6d;
+  color:white;
+  cursor:pointer;
+  box-shadow:0 10px 25px rgba(0,0,0,.4);
+}
+
+button:hover{
+  background:#ff1f4c;
+}
+
+/* Animations */
+@keyframes fade{
+  from{opacity:0; transform:translateY(30px);}
+  to{opacity:1;}
+}
+
+.glow{
+  text-shadow:
+    0 0 10px #ff4d6d,
+    0 0 25px #ff4d6d,
+    0 5px 20px rgba(0,0,0,0.8);
+  animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+  from{text-shadow:0 0 10px #ff4d6d;}
+  to{text-shadow:0 0 35px #ff85a1;}
+}
+
+/* Mobile */
+@media(max-width:600px){
+  h1{font-size:34px;}
+  p{font-size:18px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1 class="glow">Why You’re Special 🌹</h1>
+
+  <p>
+    You are special because you are my <b>best Shona Pona Babu</b> 💕<br>
+    Your eyes are so pretty that I get lost in them every time 👀✨<br>
+    Your hair is so beautiful and soft that I can’t stop admiring it 💫<br>
+    Your smile lights up my world and makes every day brighter 😊💖<br>
+    Your laughter is my favorite melody 🎶❤️<br>
+    Your hugs are the safest place in the world 🤗💞<br>
+    Your kindness, love, and care make you one of a kind 🌸💘<br>
+    Every little thing about you makes me fall for you more every day 💕
+  </p>
+
+  <button onclick="next()">Next ➡️</button>
+</div>
+
+<script>
+function next(){
+  location.href="page5.html";
+}
+</script>
+
+</body>
+</html>
+
+
+

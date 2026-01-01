@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You ❤️</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+body{
+ height:100vh;
+ background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+ url('first.jpeg') center/cover no-repeat;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ color:white;
+ text-align:center;
+ overflow:hidden;
+}
+.container{max-width:800px;padding:30px;animation:fade 1.5s;}
+h1{font-size:48px;}
+p{font-size:22px;margin-top:20px;}
+button{
+ margin-top:30px;
+ padding:12px 35px;
+ border:none;
+ border-radius:30px;
+ font-size:18px;
+ background:#ff4d6d;
+ color:white;
+ cursor:pointer;
+}
+button:hover{background:#ff1f4c;}
+
+@keyframes fade{
+ from{opacity:0;transform:scale(.9);}
+ to{opacity:1;transform:scale(1);}
+}
+
+/* Glowing Name */
+.glow{
+ color:#fff;
+ text-shadow:0 0 10px #ff4d6d,0 0 20px #ff4d6d;
+ animation:glow 2s infinite alternate;
+}
+@keyframes glow{
+ from{text-shadow:0 0 10px #ff4d6d;}
+ to{text-shadow:0 0 30px #ff85a1;}
+}
+
+/* Hearts */
+.heart{
+ position:absolute;
+ color:red;
+ animation:float 6s linear infinite;
+}
+@keyframes float{
+ from{transform:translateY(0);opacity:1;}
+ to{transform:translateY(-800px);opacity:0;}
+}
+</style>
+
+</head>
+<body>
+<div class="container">
+<h1>🔐 Private Surprise</h1>
+<p>Enter our secret ❤️</p>
+<input id="pass" type="password" style="padding:12px;font-size:18px;">
+<br>
+<button onclick="check()">Unlock 💖</button>
+</div>
+
+<script>
+function check(){
+ if(document.getElementById("pass").value==="love"){
+   window.location.href="page1.html";
+ } else alert("Wrong password 😢");
+}
+</script>
+</body>
+</html>

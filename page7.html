@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Future</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:
+      linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+      url('baby.jpeg') center center / contain no-repeat;
+    background-color:#000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.container{
+    padding:40px;
+    max-width:900px;
+    animation:fade 1.5s ease;
+}
+
+h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+/* Future text */
+.future-text{
+    font-size:24px;
+    line-height:1.8;
+    opacity:0.95;
+}
+
+.future-text span{
+    display:block;
+    margin-bottom:18px;
+}
+
+/* Highlight line */
+.highlight{
+    margin-top:30px;
+    font-size:30px;
+    font-weight:600;
+    color:#ff85a1;
+    text-shadow:0 0 15px rgba(255,133,161,0.6);
+}
+
+/* Button */
+button{
+    margin-top:40px;
+    padding:14px 42px;
+    border:none;
+    border-radius:30px;
+    font-size:18px;
+    background:#ff4d6d;
+    color:white;
+    cursor:pointer;
+    box-shadow:0 8px 25px rgba(255,77,109,0.4);
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ff1f4c;
+    transform:scale(1.05);
+}
+
+@keyframes fade{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1>Our Future 💑</h1>
+
+<div class="future-text">
+    <span>💖 My <b>wifyuu</b>, I want to stay with you forever, holding your hand through every phase of life, loving you more and more and more with each passing day 🥺❤️</span>
+
+    <span>✨ I want us to create infinite memories together, celebrate infinite years of love, laughter, and togetherness, growing stronger with time and never giving up on each other 💞♾️</span>
+
+    <span>👶💕 I dream of having our <b>cutu cutu babies</b> with eyes like you 👀✨, dimples like me 😄, lips like you 💋, goru like me 😋 — little pieces of us filled with love and happiness</span>
+
+    <span>🫶 I want us to always stay close, always be each other’s comfort, sharing <b>lovelu lovely chipku phas</b> every time, no matter where life takes us 💓🤍</span>
+
+    <span>🌸 With you, my future feels safe, beautiful, and full of love — because as long as I have you, I have everything 💗</span>
+</div>
+
+<div class="highlight">
+    Forever yours, my wifyuu 💍❤️ infinite love ♾️🥹
+</div>
+
+<button onclick="next()">Next ➡️</button>
+
+</div>
+
+<script>
+function next(){
+    location.href="page8.html";
+}
+</script>
+
+</body>
+</html>

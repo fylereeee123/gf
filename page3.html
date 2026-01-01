@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Story</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url('suhani1.jpeg');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* TEXT CONTAINER – NO BLUR */
+.container{
+    max-width:900px;
+    width:100%;
+    padding:30px;
+    animation:fade 1.5s;
+    background: rgba(0,0,0,0.25); /* only dark overlay */
+    border-radius:20px;
+}
+
+h1{
+    font-size:clamp(28px, 4vw, 46px);
+    margin-bottom:20px;
+}
+
+p{
+    font-size:clamp(16px, 2.2vw, 22px);
+    margin-top:18px;
+    line-height:1.7;
+}
+
+button{
+    margin-top:30px;
+    padding:12px 35px;
+    border:none;
+    border-radius:30px;
+    font-size:18px;
+    background:#ff4d6d;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ff1f4c;
+    transform:scale(1.05);
+}
+
+/* ANIMATIONS */
+@keyframes fade{
+    from{opacity:0;transform:scale(.95);}
+    to{opacity:1;transform:scale(1);}
+}
+
+.glow{
+    color:#fff;
+    text-shadow:0 0 10px #ff4d6d,0 0 30px #ff4d6d;
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{text-shadow:0 0 10px #ff4d6d;}
+    to{text-shadow:0 0 35px #ff85a1;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1 class="glow">The Day We Met ✨</h1>
+
+<p>
+Do you remember the very first time we met? It was so random, so unexpected,
+yet somehow it felt meant to be. We met in the metro, two strangers sharing
+a few conversations for just two days, not knowing that those small talks
+were quietly becoming something special.
+</p>
+
+<p>
+Then came the day we finally met again — walking together, shopping at H&amp;M,
+laughing over the smallest things, and slowly getting comfortable with each
+other without even realizing it. From there, we went to Hauz Khas, sat down
+for coffee, and laughed… laughed like the world around us didn’t matter at all.
+</p>
+
+<p>
+From day one, we were already “shona, pona, babu” — cute, silly, and perfectly
+us. There was something so pure, so effortless between us that day, something
+that felt warm and real in a way words can’t fully explain.
+</p>
+
+<p>
+And when you said, “Dubara zarur milna,” my heart already knew it wasn’t the
+last time. We met again the very next day. That day, in the metro, we held
+hands for the first time — a small moment, but one that meant everything to me.
+</p>
+
+<p>
+We visited the art gallery, stood close, shared quiet smiles, and when we
+hugged, something beautiful sparked between us. That was the moment I realized
+this wasn’t just a meeting — it was the beginning of our love story.
+</p>
+
+<button onclick="next()">Next ➡️</button>
+</div>
+
+<script>
+function next(){
+    location.href="page4.html";
+}
+</script>
+
+</body>
+</html>
+

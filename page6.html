@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Love</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:
+      linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+      url('car.jpeg') center center / contain no-repeat;
+    background-color:#000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.container{
+    padding:40px;
+    max-width:900px;
+    animation:fade 1.5s ease;
+}
+
+h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+/* Love text */
+.love-text{
+    font-size:24px;
+    line-height:1.8;
+    opacity:0.95;
+}
+
+.love-text span{
+    display:block;
+    margin-bottom:18px;
+}
+
+/* Final line */
+.final-love{
+    margin-top:30px;
+    font-size:30px;
+    font-weight:600;
+    color:#ff85a1;
+    text-shadow:0 0 15px rgba(255,133,161,0.6);
+}
+
+/* Button */
+button{
+    margin-top:40px;
+    padding:14px 42px;
+    border:none;
+    border-radius:30px;
+    font-size:18px;
+    background:#ff4d6d;
+    color:white;
+    cursor:pointer;
+    box-shadow:0 8px 25px rgba(255,77,109,0.4);
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ff1f4c;
+    transform:scale(1.05);
+}
+
+@keyframes fade{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1>Things I Love About You ❤️</h1>
+
+<div class="love-text">
+    <span>💖 I love <b>your caring</b>, my <b>shona pona babu</b>, the way you love me so purely and make my heart feel safe every single day 🥺✨</span>
+
+    <span>💞 I love <b>your caring</b>, my <b>wifyuu</b>, the way you stand by me, believe in me, and make everything feel possible with your love ❤️</span>
+
+    <span>🌸 I love <b>your caring</b>, my <b>lola</b>, the way your smile heals me, your presence calms me, and your love feels like home 🏡💗</span>
+
+    <span>🫶 I love <b>your caring</b>, my <b>bubu</b>, the way you accept me completely and love me in ways I never knew I needed 💘</span>
+
+    <span>✨ I love <b>your caring</b> heart, my everything, the way you choose me every day and make my life more beautiful just by being in it 💓</span>
+</div>
+
+<div class="final-love">
+    I love you my bestest wifyuu 💍❤️ forever & always 🥹💖
+</div>
+
+<button onclick="next()">Next ➡️</button>
+
+</div>
+
+<script>
+function next(){
+    location.href="page7.html";
+}
+</script>
+</body>
+</html>

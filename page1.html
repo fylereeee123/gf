@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Ready?</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:
+      linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+      url('blue.jpeg') center center / contain no-repeat;
+    background-color:#000; /* fills empty space */
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+/* Center content */
+.container{
+    padding:40px;
+    animation:fade 1.5s ease;
+}
+
+/* Heading */
+h1{
+    font-size:48px;
+    margin-bottom:12px;
+}
+
+/* Timer text */
+p{
+    font-size:22px;
+    opacity:0.9;
+}
+
+/* Button */
+button{
+    margin-top:30px;
+    padding:14px 42px;
+    border:none;
+    border-radius:30px;
+    font-size:18px;
+    background:#ff4d6d;
+    color:white;
+    cursor:pointer;
+    box-shadow:0 8px 25px rgba(255,77,109,0.4);
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ff1f4c;
+    transform:scale(1.05);
+}
+
+/* Animation */
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Something Special ✨💖</h1>
+    <p id="t">Starting in 5 seconds ⏳</p>
+    <button onclick="next()">Start 💖</button>
+</div>
+
+<script>
+let c = 5;
+
+let timer = setInterval(() => {
+    if(c > 0){
+        document.getElementById("t").innerText =
+        "Starting in " + c + " seconds ⏳";
+        c--;
+    } else {
+        clearInterval(timer);
+        location.href = "page2.html"; // AUTO NEXT PAGE
+    }
+}, 1000);
+
+function next(){
+    location.href = "page2.html";
+}
+</script>
+
+</body>
+</html>
+
+

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head><title>Hi Love</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+body{
+ height:100vh;
+ background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+ url('suhani.jpeg') center/cover no-repeat;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ color:white;
+ text-align:center;
+ overflow:hidden;
+}
+.container{max-width:800px;padding:30px;animation:fade 1.5s;}
+h1{font-size:46px;}
+p{font-size:22px;margin-top:20px;}
+button{
+ margin-top:30px;
+ padding:12px 35px;
+ border:none;
+ border-radius:30px;
+ font-size:18px;
+ background:#ff4d6d;
+ color:white;
+ cursor:pointer;
+}
+button:hover{background:#ff1f4c;}
+@keyframes fade{from{opacity:0;transform:scale(.9);}to{opacity:1;}}
+.glow{
+ color:#fff;
+ text-shadow:0 0 10px #ff4d6d,0 0 30px #ff4d6d;
+ animation:glow 2s infinite alternate;
+}
+@keyframes glow{
+ from{text-shadow:0 0 10px #ff4d6d;}
+ to{text-shadow:0 0 40px #ff85a1;}
+}
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>Welcome, <span class="glow">My Wifeyyy ❤️</span></h1>
+
+    <p>
+        From the moment you walked into my life, everything changed in the most
+        beautiful way. This little space on the internet is just for you —
+        because you deserve something as special, warm, and magical as your heart.
+    </p>
+
+    <p>
+        You are not just a part of my life, you are my comfort, my strength,
+        my happiness, and my safe place. Every smile of yours makes my world
+        brighter, every word of yours feels like home, and every moment with
+        you is a memory I want to keep forever.
+    </p>
+
+    <p>
+        This surprise is my small way of telling you how deeply I love you,
+        how thankful I am for you, and how proud I am to call you mine.
+        No matter where life takes us, my heart will always choose you —
+        today, tomorrow, and always.
+    </p>
+
+    <p class="glow">
+        Welcome to my heart, my love 💖
+    </p>
+
+    <button onclick="next()">Next ➡️</button>
+</div>
+
+
+<script>function next(){location.href="page3.html";}</script>
+</body>
+</html>
+
+
